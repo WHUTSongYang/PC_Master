@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "pc-spec": {
+      "command": "python",
+      "args": ["-m", "mcp_server.pc_spec_server"]
+    }
+  }
+}

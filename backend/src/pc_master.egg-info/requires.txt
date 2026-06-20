@@ -1,0 +1,15 @@
+fastapi
+langgraph
+openai
+PyMySQL
+pymilvus
+python-dotenv
+typing_extensions
+uvicorn
+requests
+beautifulsoup4
+tavily-python
+
+[dev]
+httpx
+pytest

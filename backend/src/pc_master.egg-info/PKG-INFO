@@ -1,0 +1,19 @@
+Metadata-Version: 2.4
+Name: pc-master
+Version: 0.1.0
+Summary: 智能装机助手多 Agent 系统
+Requires-Python: >=3.11
+Requires-Dist: fastapi
+Requires-Dist: langgraph
+Requires-Dist: openai
+Requires-Dist: PyMySQL
+Requires-Dist: pymilvus
+Requires-Dist: python-dotenv
+Requires-Dist: typing_extensions
+Requires-Dist: uvicorn
+Requires-Dist: requests
+Requires-Dist: beautifulsoup4
+Requires-Dist: tavily-python
+Provides-Extra: dev
+Requires-Dist: httpx; extra == "dev"
+Requires-Dist: pytest; extra == "dev"

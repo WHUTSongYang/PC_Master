@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(PYTHONPATH=/e/project/PC_Master/backend/src /e/project/PC_Master/backend/.venv/Scripts/python -c ' *)",
+      "Bash(npm run *)",
+      "Bash(mkdir -p /e/project/PC_Master/.claude/skills/pc-build-from-spec)",
+      "Bash(PYTHONPATH=src python -m pytest tests/ -v)"
+    ],
+    "additionalDirectories": [
+      "E:\\project\\PC_Master\\.claude\\skills\\pc-build-from-spec"
+    ]
+  }
+}

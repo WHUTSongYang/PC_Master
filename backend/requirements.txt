@@ -1,0 +1,12 @@
+fastapi
+langgraph
+openai
+PyMySQL
+pymilvus
+python-dotenv
+typing_extensions
+uvicorn
+
+# 以下仅爬虫使用
+requests
+beautifulsoup4

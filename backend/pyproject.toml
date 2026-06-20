@@ -1,0 +1,32 @@
+[project]
+name = "pc-master"
+version = "0.1.0"
+description = "智能装机助手多 Agent 系统"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "langgraph",
+    "openai",
+    "PyMySQL",
+    "pymilvus",
+    "python-dotenv",
+    "typing_extensions",
+    "uvicorn",
+    # 以下仅爬虫使用，Agent 应用运行时不依赖
+    "requests",
+    "beautifulsoup4",
+    "tavily-python",
+    # MCP 工具使用，查询本机硬件配置
+    "WMI",
+]
+
+[project.optional-dependencies]
+dev = [
+    "httpx",
+    "pytest",
+]
+
+[tool.pytest.ini_options]
+# "." 让 crawler/ 包在测试中可直接 import
+pythonpath = ["src", "."]
+testpaths = ["tests"]
